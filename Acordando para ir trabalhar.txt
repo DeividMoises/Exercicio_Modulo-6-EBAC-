@@ -1,0 +1,19 @@
+Acordando para ir trabalhar
+
+inicio
+    desligar o despertador
+    mexer no celular por 30 minutos
+    levantar da cama
+    escolher a roupa para ir trabalhar
+    pegar a toalha
+    ir para o banheiro
+    tomar banho
+    escovar os dentes
+    se enxugar
+    colocar a roupa de trabalho
+    arrumar o cabelo
+    arrumar a bolsa
+    orar antes de sair
+    abraçar o cachorro
+    ir para o ponto de onibus
+fim
